@@ -1,0 +1,30 @@
+# Full real-mode stack — SQLite + Groq LLM + TF-IDF search + PubMed + NetworkX
+# No Postgres, Neo4j, Redis, or PyTorch required.
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-multipart==0.0.12
+httpx==0.27.2
+
+# Database (SQLite via SQLAlchemy — zero install)
+sqlalchemy==2.0.35
+
+# LLM — Groq (LLaMA-3)
+groq==0.11.0
+
+# Search — scikit-learn TF-IDF (no PyTorch, no heavy deps)
+scikit-learn==1.6.1
+numpy==2.2.6
+
+# Graph (in-process, persisted to JSON)
+networkx==3.3
+
+# Disk cache (replaces Redis)
+diskcache==5.6.3
+
+# PDF text extraction for document upload
+pypdf==4.3.1
+
+# Utilities
+python-dotenv==1.0.1
