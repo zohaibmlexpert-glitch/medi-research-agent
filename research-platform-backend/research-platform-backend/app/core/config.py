@@ -31,7 +31,9 @@ class Settings(BaseSettings):
         "http://localhost:4173",
         "http://127.0.0.1:5173",
         "https://meridian-research.pages.dev",
+        "https://medi-research-agent-production.up.railway.app",
         "https://*.pages.dev",
+        "https://*.railway.app",
     ]
 
     # LLM
