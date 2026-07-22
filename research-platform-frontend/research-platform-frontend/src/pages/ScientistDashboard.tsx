@@ -7,12 +7,11 @@ import { useNavigate } from 'react-router-dom'
 import { AppShell } from '@/components/AppShell'
 import { MetricCard } from '@/components/MetricCard'
 import { EntityTag } from '@/components/EntityTag'
-import { ConfidenceGauge } from '@/components/ConfidenceGauge'
 import { getDashboard, uploadDocument, getAnalyticsSummary, runResearchAgent } from '@/services/api'
 import type { DashboardMetrics, AnalyticsSummary, IngestJob } from '@/types'
 import { useAuth } from '@/context/AuthContext'
 import {
-  Upload, FlaskConical, Network, Activity, Bot,
+  Upload, Network, Activity, Bot,
   RefreshCw, ArrowRight, CircleCheck, CircleAlert,
   TestTube, ChartColumn, Clock, FileText, Layers,
 } from 'lucide-react'

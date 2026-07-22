@@ -8,7 +8,7 @@ import { AppShell } from '@/components/AppShell'
 import { MetricCard } from '@/components/MetricCard'
 import { EntityTag } from '@/components/EntityTag'
 import { ConfidenceGauge } from '@/components/ConfidenceGauge'
-import { getDashboard, search, getContradictions, getHypotheses } from '@/services/api'
+import { getDashboard, getContradictions, getHypotheses } from '@/services/api'
 import type { DashboardMetrics, ContradictionPair, Hypothesis } from '@/types'
 import { useAuth } from '@/context/AuthContext'
 import {
